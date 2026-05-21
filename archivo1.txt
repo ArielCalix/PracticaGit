@@ -1,1 +1,3 @@
-Hola practica de git
+Hola practica de git,
+
+Día 2 modificando rama
