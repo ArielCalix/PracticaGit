@@ -2,4 +2,8 @@ Hola practica de git,
 
 Día 2 modificando rama
 
+<<<<<<< Updated upstream
 Día 2 modificando rama features
+=======
+Día 3 modificando rama docentes
+>>>>>>> Stashed changes
